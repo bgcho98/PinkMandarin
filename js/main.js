@@ -197,6 +197,7 @@
               '<h4 data-ko="법적 고지" data-en="Legal">법적 고지</h4>' +
               '<ul class="footer-links">' +
                 '<li><a href="' + base + 'my-private-review/privacy.html" data-ko="My Private Review 개인정보처리방침" data-en="My Private Review Privacy Policy">My Private Review 개인정보처리방침</a></li>' +
+                '<li><a href="' + base + 'my-private-review/terms.html" data-ko="My Private Review 이용약관" data-en="My Private Review Terms of Service">My Private Review 이용약관</a></li>' +
                 '<li><a href="' + base + 'petoxia/privacy.html" data-ko="Petoxia 개인정보처리방침" data-en="Petoxia Privacy Policy">Petoxia 개인정보처리방침</a></li>' +
                 '<li><a href="' + base + 'petoxia/terms.html" data-ko="Petoxia 이용약관" data-en="Petoxia Terms of Service">Petoxia 이용약관</a></li>' +
                 '<li><a href="' + base + 'math-move/privacy.html" data-ko="Math Move 개인정보처리방침" data-en="Math Move Privacy Policy">Math Move 개인정보처리방침</a></li>' +
