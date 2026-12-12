@@ -605,6 +605,10 @@ img {
   background: linear-gradient(135deg, #EDE9FE, #FDE68A);
 }
 
+.app-card-visual.eggescape-bg {
+  background: linear-gradient(135deg, #FFF7E6, #FDE2C8);
+}
+
 .app-card-visual.sct-bg {
   background: linear-gradient(135deg, #E3F2FD, #E8EAF6);
 }

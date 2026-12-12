@@ -189,6 +189,7 @@
                 '<li><a href="' + base + 'index.html#apps">Petoxia</a></li>' +
                 '<li><a href="' + base + 'math-move/index.html">Math Move</a></li>' +
                 '<li><a href="' + base + 'mallang-studio/index.html" data-ko="말랑 공방" data-en="Mallang Studio">말랑 공방</a></li>' +
+                '<li><a href="' + base + 'egg-escape/index.html" data-ko="메추리알 대탈출" data-en="Quail Egg Escape">메추리알 대탈출</a></li>' +
                 '<li><a href="https://github.com/bgcho98/spring-config-table">Spring Config Table</a></li>' +
                 '<li><a href="' + base + 'menubarmore/index.html">MenuBarMore</a></li>' +
               '</ul>' +
@@ -203,6 +204,8 @@
                 '<li><a href="' + base + 'math-move/privacy.html" data-ko="Math Move 개인정보처리방침" data-en="Math Move Privacy Policy">Math Move 개인정보처리방침</a></li>' +
                 '<li><a href="' + base + 'mallang-studio/privacy.html" data-ko="말랑 공방 개인정보처리방침" data-en="Mallang Studio Privacy Policy">말랑 공방 개인정보처리방침</a></li>' +
                 '<li><a href="' + base + 'mallang-studio/terms.html" data-ko="말랑 공방 이용약관" data-en="Mallang Studio Terms of Service">말랑 공방 이용약관</a></li>' +
+                '<li><a href="' + base + 'egg-escape/privacy.html" data-ko="메추리알 대탈출 개인정보처리방침" data-en="Quail Egg Escape Privacy Policy">메추리알 대탈출 개인정보처리방침</a></li>' +
+                '<li><a href="' + base + 'egg-escape/terms.html" data-ko="메추리알 대탈출 이용약관" data-en="Quail Egg Escape Terms of Service">메추리알 대탈출 이용약관</a></li>' +
               '</ul>' +
             '</div>' +
           '</div>' +
