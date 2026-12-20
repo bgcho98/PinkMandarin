@@ -609,6 +609,10 @@ img {
   background: linear-gradient(135deg, #FFF7E6, #FDE2C8);
 }
 
+.app-card-visual.kidsmuseum-bg {
+  background: linear-gradient(135deg, #E0F2FE, #FDF2F8);
+}
+
 .app-card-visual.sct-bg {
   background: linear-gradient(135deg, #E3F2FD, #E8EAF6);
 }
@@ -654,10 +658,55 @@ img {
   color: #d97706;
 }
 
+/* 출시했지만 아직 다듬는 중인 앱(베타) */
+.badge-beta {
+  background: #fce7f3;
+  color: #db2777;
+}
+
 /* 스토어가 아닌 직접 배포임을 알리는 중립 배지 */
 .badge-direct {
   background: #e0e7ff;
   color: #4338ca;
+}
+
+/* 베타 테스트 중인 앱: 카드의 한 줄 안내와 상세 페이지의 눈에 띄는 띠 */
+.beta-note {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: #fdf2f8;
+  color: #be185d;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.beta-banner {
+  background: #fdf2f8;
+  border: 2px solid #f9a8d4;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #831843;
+}
+
+.beta-banner strong {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 2px 10px;
+  border-radius: 50px;
+  background: #db2777;
+  color: #fff;
+  font-size: 0.85rem;
+}
+
+.beta-banner a {
+  color: #be185d;
+  text-decoration: underline;
+  word-break: break-all;
 }
 
 /* 앱스토어를 찾아 헤매지 않도록 다운로드 버튼 위에 두는 안내 */
