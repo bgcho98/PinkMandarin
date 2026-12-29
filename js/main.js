@@ -193,6 +193,7 @@
                 '<li><a href="' + base + 'egg-escape/index.html" data-ko="메추리알 대탈출" data-en="Quail Egg Escape">메추리알 대탈출</a></li>' +
                 '<li><a href="https://github.com/bgcho98/spring-config-table">Spring Config Table</a></li>' +
                 '<li><a href="' + base + 'menubarmore/index.html">MenuBarMore</a></li>' +
+                '<li><a href="' + base + 'recent-tab-switcher/index.html" data-ko="최근 탭 전환기" data-en="Recent Tab Switcher">최근 탭 전환기</a></li>' +
               '</ul>' +
             '</div>' +
             '<div>' +
